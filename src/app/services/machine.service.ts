@@ -6,7 +6,7 @@ import { Machine } from '../models/machine.model';
 @Injectable({
   providedIn: 'root'
 })
-export class MachineServce {
+export class MachineService {
   private apiUrl = 'http://localhost:5075/machines';
 
   constructor(private http: HttpClient) { }
