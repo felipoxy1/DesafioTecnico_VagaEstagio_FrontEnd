@@ -1,59 +1,42 @@
-# MyMachineApp
+### Frontend da Plataforma de Monitoramento de Máquinas
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
+## Visão Geral do Projeto
+Este repositório contém a parte Frontend de uma aplicação que simula uma plataforma de monitoramento de máquinas pesadas. A interface, construída em Angular (TypeScript), consome uma API RESTful desenvolvida em .NET (C#), que se encontra em um repositório separado.
 
-## Development server
+## Tecnologias Utilizadas
+Angular 17+
 
-To start a local development server, run:
+TypeScript
 
-```bash
+HTML5 & CSS3
+
+## Como Rodar o Projeto
+Para que a aplicação funcione corretamente, é necessário que o Backend esteja rodando localmente. Se você ainda não o configurou, siga as instruções no repositório do backend.
+
+Pré-requisitos: Certifique-se de que você tem o Node.js e o Angular CLI instalados.
+
+Navegue para a pasta do projeto:
+
+cd Frontend/MyMachineApp
+
+Instale as dependências:
+
+npm install
+
+Rode a aplicação:
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+O frontend estará acessível em http://localhost:4200 e se comunicará com o backend que deve estar rodando em http://localhost:5075.
 
-## Code scaffolding
+## Funcionalidades Implementadas (Frontend)
+Dashboard: Página principal que exibe uma tabela com todas as máquinas, incluindo um filtro por status.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Página de Cadastro: Formulário para adicionar uma nova máquina, com validação básica.
 
-```bash
-ng generate component component-name
-```
+Página de Detalhes: Exibe as informações completas de uma máquina, acessada a partir do dashboard.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Problemas e Soluções (Extras)
+O desafio recomendava a implementação de um mapa para exibir a localização das máquinas. No entanto, durante o desenvolvimento, foram identificados problemas de incompatibilidade entre a versão mais recente do Angular e a biblioteca de mapas Leaflet.js.
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Devido a conflitos de dependências, a implementação da funcionalidade de mapa foi descontinuada para garantir a estabilidade e o funcionamento correto da aplicação nos requisitos obrigatórios do desafio.
