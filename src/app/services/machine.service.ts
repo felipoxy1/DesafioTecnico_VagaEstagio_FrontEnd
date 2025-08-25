@@ -7,7 +7,7 @@ import { Machine } from '../models/machine.model';
   providedIn: 'root'
 })
 export class MachineService {
-  private apiUrl = 'http://localhost:5075/machines';
+  private apiUrl = 'http://localhost:5075/api/machines';
 
   constructor(private http: HttpClient) { }
 
